@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product &amp; Service Card Layout - Kashik Jindal (2610990312, G-15)</title>
+<link rel="stylesheet" href="cards.css">
+<style>
+* { box-sizing: border-box; }
+body { font: 14px/1.4 "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; color: #1f2937; background: linear-gradient(180deg, #ede9fe 0%, #f3f1f9 220px, #f8fafc 100%); margin: 0; }
+header { background: linear-gradient(135deg, #3b0f80 0%, #5b21b6 55%, #7c3aed 100%); color: #fff; text-align: center; padding: 0.9rem 1.2rem; border-bottom: 4px solid #2e0a66; box-shadow: 0 3px 10px rgba(59, 15, 128, 0.2); }
+h1 { margin: 0; font-size: 1.75rem; letter-spacing: 0.4px; }
+.tagline { margin: 0.25rem 0 0; font-style: italic; font-size: 0.9rem; color: #ede9fe; }
+.badges { margin-top: 0.45rem; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+.badge { background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.28); padding: 2px 10px; border-radius: 999px; font-size: 0.76rem; font-weight: 600; }
+main { max-width: 1200px; margin: auto; padding: 10px 12px; }
+section { background: #fff; padding: 0.75rem 0.95rem 0.9rem; margin-bottom: 10px; border: 1px solid #d8d3ea; border-top: 3px solid #5b21b6; border-radius: 8px; box-shadow: 0 2px 6px rgba(31, 41, 55, 0.04); }
+h2 { color: #5b21b6; border-bottom: 2px solid #ddd6fe; padding-bottom: 4px; margin: 0 0 8px; font-size: 1.12rem; display: flex; align-items: center; gap: 7px; }
+h2::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #7c3aed; display: inline-block; }
+h3, h4 { margin: 0 0 4px; color: #111827; }
+section code { background: #ebe7f7; color: #4c1d95; padding: 1px 5px; border-radius: 4px; font-weight: bold; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; align-items: stretch; }
+.span2 { grid-column: span 2; }
+.product-card { height: 185px; background: linear-gradient(180deg, #ffffff 0%, #faf9fd 100%); border: 2px solid #d8d3ea; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 5px rgba(91, 33, 182, 0.06); transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease; }
+.product-card:hover { border-color: #5b21b6; background: #f5f1ff; transform: translateY(-2px); box-shadow: 0 5px 12px rgba(91, 33, 182, 0.12); }
+.banner { color: #fff; font-weight: bold; font-size: 0.76rem; letter-spacing: 1px; padding: 6px 10px; }
+.body { padding: 8px 10px; flex: 1; }
+.body p { margin: 3px 0 0; font-size: 0.85rem; }
+.price { font-weight: bold; color: #5b21b6; font-size: 1rem; }
+.foot { background: #ebe7f7; padding: 5px 10px; font-size: 0.78rem; border-top: 1px solid #d8d3ea; }
+.box-content, .box-border { width: 200px; height: 55px; padding: 10px; margin: 6px auto 0; font-size: 0.85rem; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 600; }
+.box-content { box-sizing: content-box; border: 4px solid #be123c; background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%); color: #9f1239; }
+.box-border { box-sizing: border-box; border: 4px solid #0d9488; background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%); color: #115e59; }
+.cell { margin: 0; padding: 8px 10px; background: #faf9fd; border: 1px solid #e2def0; border-radius: 7px; font-size: 0.88rem; }
+footer { text-align: center; padding: 0.65rem; color: #5b5575; font-size: 0.84rem; background: #f1eef9; border-top: 1px solid #ddd6fe; }
+@media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .grid { grid-template-columns: 1fr; } .span2 { grid-column: auto; } }
+@page { size: A4 landscape; margin: 5mm; }
+@media print {
+  * { print-color-adjust: exact; }
+  body { zoom: 0.78; background: #fff; }
+  .grid { grid-template-columns: repeat(4, 1fr) !important; gap: 6px; }
+  .span2 { grid-column: span 2 !important; }
+  .product-card { height: 150px; box-shadow: none; transform: none; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Product &amp; Service Card Layout</h1>
+  <p class="tagline">Margin, Padding, Border, Background, Width, Height &amp; Box-Sizing &bull; Kashik Jindal &bull; 2610990312 &bull; G-15</p>
+  <div class="badges">
+    <span class="badge">Kashik Jindal</span>
+    <span class="badge">Roll No: 2610990312</span>
+    <span class="badge">Group G-15</span>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>1. Product &amp; Service Cards</h2>
+    <div class="grid">
+      <div class="product-card">
+        <div class="banner" style="background: linear-gradient(90deg, #5b21b6, #6d28d9);">WEB HOSTING</div>
+        <div class="body"><h3>Cloud Starter Plan</h3><p class="price">&#8377;299 / month</p><p>20 GB storage, free SSL, and daily backups.</p></div>
+        <div class="foot"><code>width: 100%</code> | <code>height: 185px</code></div>
+      </div>
+      <div class="product-card">
+        <div class="banner" style="background: linear-gradient(90deg, #7c3aed, #8b5cf6);">UI / UX DESIGN</div>
+        <div class="body"><h3>Responsive Web Design</h3><p class="price">&#8377;4,999 / project</p><p>Clean layouts with grids, fonts, and spacing.</p></div>
+        <div class="foot"><code>padding</code> &amp; <code>margin</code></div>
+      </div>
+      <div class="product-card">
+        <div class="banner" style="background: linear-gradient(90deg, #0d9488, #0f766e);">SECURITY AUDIT</div>
+        <div class="body"><h3>Web Security Check</h3><p class="price">&#8377;3,499 / audit</p><p>Basic vulnerability check and HTTPS setup.</p></div>
+        <div class="foot"><code>border: 2px solid</code></div>
+      </div>
+      <div class="product-card" style="background: linear-gradient(180deg, #fff7ed 0%, #ffedd5 100%); border-color:#f97316;">
+        <div class="banner" style="background: linear-gradient(90deg, #c2410c, #ea580c);">FEATURED</div>
+        <div class="body"><h3>Full-Stack Setup</h3><p class="price" style="color:#c2410c;">&#8377;9,999 / app</p><p>Frontend, backend, and deployment support.</p></div>
+        <div class="foot" style="background:#fed7aa; border-top-color:#fdba74;">Inline <code>background</code></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2>2. Box-Sizing (<code>content-box</code> vs. <code>border-box</code>)</h2>
+    <div class="grid">
+      <div class="cell span2">
+        <h4><code>box-sizing: content-box</code> (Default)</h4>
+        <p><code>width: 200px</code> + <code>10px</code> padding + <code>4px</code> border = <strong>228px</strong> total width.</p>
+        <div class="box-content">content-box (228px wide)</div>
+      </div>
+      <div class="cell span2">
+        <h4><code>box-sizing: border-box</code></h4>
+        <p><code>width: 200px</code> includes padding and border = <strong>200px</strong> total width.</p>
+        <div class="box-border">border-box (200px wide)</div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2>3. Box Model Properties</h2>
+    <div class="grid">
+      <p class="cell"><strong><code>width</code> &amp; <code>height</code>:</strong> Sets fixed or flexible dimensions on cards and boxes.</p>
+      <p class="cell"><strong><code>padding</code>:</strong> Creates space inside the border around content.</p>
+      <p class="cell"><strong><code>border</code>:</strong> Draws the outline around elements.</p>
+      <p class="cell"><strong><code>margin</code> &amp; <code>background</code>:</strong> Separates elements outside and fills surfaces.</p>
+    </div>
+  </section>
+</main>
+<footer>Submitted by <strong>Kashik Jindal</strong> &bull; Roll No: <strong>2610990312</strong> &bull; Group: <strong>G-15</strong></footer>
+</body>
+</html>
