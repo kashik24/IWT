@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomato - Food Delivery</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="hero-header">
+        <div class="top-bar">
+            <h1 class="logo">zomato</h1>
+            <nav class="navbar">
+                <a href="#">Home</a>
+                <a href="#">Restaurants</a>
+                <a href="#">Offers</a>
+                <a href="#">Login</a>
+                <a href="#" class="btn-signup">Sign Up</a>
+            </nav>
+        </div>
+
+        <div class="hero-content">
+            <h2 class="brand-title">zomato</h2>
+            <p class="tagline">Discover the best food &amp; drinks in your city</p>
+
+            <!-- SEARCH -->
+            <form class="search-form">
+                <div class="input-group">
+                    <label for="location">Location:</label>
+                    <input type="text" id="location" placeholder="Enter your location">
+                </div>
+
+                <div class="input-group">
+                    <label for="search">Search:</label>
+                    <input type="text" id="search" placeholder="Search for restaurant, cuisine or dish">
+                </div>
+
+                <button type="submit">Search</button>
+            </form>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- FOOD CATEGORIES -->
+        <section class="section">
+            <h2>What's on your mind?</h2>
+
+            <table class="category-table">
+                <tr>
+                    <td>
+                        <img src="https://via.placeholder.com/120" alt="Pizza">
+                        <strong>Pizza</strong>
+                    </td>
+                    <td>
+                        <img src="https://via.placeholder.com/120" alt="Burger">
+                        <strong>Burger</strong>
+                    </td>
+                    <td>
+                        <img src="https://via.placeholder.com/120" alt="Biryani">
+                        <strong>Biryani</strong>
+                    </td>
+                    <td>
+                        <img src="https://via.placeholder.com/120" alt="North Indian">
+                        <strong>North Indian</strong>
+                    </td>
+                    <td>
+                        <img src="https://via.placeholder.com/120" alt="Chinese">
+                        <strong>Chinese</strong>
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- RESTAURANTS -->
+        <section class="section">
+            <h2>Popular Restaurants Near You</h2>
+
+            <div class="restaurant-grid">
+                <!-- RESTAURANT 1 -->
+                <article class="restaurant-card">
+                    <img src="https://via.placeholder.com/300x180" alt="Dominos Pizza">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3>Domino's Pizza</h3>
+                            <span class="rating">4.3 ⭐</span>
+                        </div>
+                        <p class="meta">Pizza, Fast Food • ₹200 for one</p>
+                        <p class="delivery-info">30 min • 2.5 km</p>
+                        <p class="description">Delicious pizzas, garlic bread and beverages.</p>
+                        <a href="#" class="btn-link">View Restaurant</a>
+                    </div>
+                </article>
+
+                <!-- RESTAURANT 2 -->
+                <article class="restaurant-card">
+                    <img src="https://via.placeholder.com/300x180" alt="Restaurant">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3>Food Paradise</h3>
+                            <span class="rating">4.5 ⭐</span>
+                        </div>
+                        <p class="meta">Indian, Chinese • ₹300 for one</p>
+                        <p class="delivery-info">25 min • 1.8 km</p>
+                        <p class="description">Indian meals, noodles, fried rice and more.</p>
+                        <a href="#" class="btn-link">View Restaurant</a>
+                    </div>
+                </article>
+
+                <!-- RESTAURANT 3 -->
+                <article class="restaurant-card">
+                    <img src="https://via.placeholder.com/300x180" alt="Biryani">
+                    <div class="card-body">
+                        <div class="card-header">
+                            <h3>Biryani House</h3>
+                            <span class="rating">4.6 ⭐</span>
+                        </div>
+                        <p class="meta">Biryani, Mughlai • ₹250 for one</p>
+                        <p class="delivery-info">35 min • 3.2 km</p>
+                        <p class="description">Delicious chicken, mutton and veg biryani.</p>
+                        <a href="#" class="btn-link">View Restaurant</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- RESTAURANT MENU -->
+        <section class="section">
+            <h2>Popular Dishes</h2>
+
+            <table class="menu-table">
+                <thead>
+                    <tr>
+                        <th>Dish</th>
+                        <th>Restaurant</th>
+                        <th>Price</th>
+                        <th>Rating</th>
+                        <th>Order</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Margherita Pizza</td>
+                        <td>Domino's Pizza</td>
+                        <td>₹199</td>
+                        <td><span class="rating">4.4 ⭐</span></td>
+                        <td><button class="btn-order">Order Now</button></td>
+                    </tr>
+                    <tr>
+                        <td>Chicken Biryani</td>
+                        <td>Biryani House</td>
+                        <td>₹249</td>
+                        <td><span class="rating">4.6 ⭐</span></td>
+                        <td><button class="btn-order">Order Now</button></td>
+                    </tr>
+                    <tr>
+                        <td>Veg Burger</td>
+                        <td>Food Paradise</td>
+                        <td>₹149</td>
+                        <td><span class="rating">4.3 ⭐</span></td>
+                        <td><button class="btn-order">Order Now</button></td>
+                    </tr>
+                    <tr>
+                        <td>Fried Rice</td>
+                        <td>Food Paradise</td>
+                        <td>₹179</td>
+                        <td><span class="rating">4.2 ⭐</span></td>
+                        <td><button class="btn-order">Order Now</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="section how-it-works">
+            <h2>How Zomato Works</h2>
+
+            <ol class="steps-list">
+                <li>Enter your location</li>
+                <li>Search for your favourite restaurant</li>
+                <li>Select your favourite food</li>
+                <li>Place your order</li>
+                <li>Enjoy your food!</li>
+            </ol>
+        </section>
+
+        <!-- APP SECTION -->
+        <section class="app-banner">
+            <h2>Get the Zomato App</h2>
+            <p>Download the app and order your favourite food from anywhere.</p>
+            <button class="btn-download">Download App</button>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <h2 class="footer-logo">zomato</h2>
+
+            <div class="footer-links">
+                <a href="#">About Zomato</a>
+                <a href="#">Careers</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms &amp; Conditions</a>
+            </div>
+
+            <p class="social-links">
+                Follow us:
+                <a href="#">Instagram</a> |
+                <a href="#">Facebook</a> |
+                <a href="#">Twitter</a>
+            </p>
+
+            <p class="copyright">
+                © 2026 Zomato Clone. Made for learning HTML &amp; CSS.
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
