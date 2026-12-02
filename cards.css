@@ -1,0 +1,61 @@
+@media print {
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    font-size: 14px;
+    height: 100%;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 98vh;
+  }
+
+  header {
+    padding: 12px 14px;
+  }
+
+  main {
+    flex: 1;
+    max-width: 100%;
+    padding: 10px 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  section {
+    flex: 1;
+    margin-bottom: 0 !important;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .grid {
+    flex: 1;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .span2 {
+    grid-column: span 2 !important;
+  }
+
+  .product-card {
+    height: 100%;
+    min-height: 190px;
+  }
+
+  footer {
+    padding: 6px 0 2px;
+  }
+}
